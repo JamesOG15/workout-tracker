@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "dataRevision": 2026,
+  "dataRevision": 2040,
   "createdAt": "2026-07-19T20:46:48.193Z",
-  "updatedAt": "2026-11-21T17:59:50.209Z",
+  "updatedAt": "2026-11-21T18:08:22.936Z",
   "settings": {
     "weeklyTarget": 3,
     "weekStartsOn": "monday",
@@ -5425,25 +5425,72 @@
               "id": "07961201-fe15-47e3-bed9-8ef3fc26dd69",
               "position": 2,
               "setType": "working",
-              "isCompleted": false,
+              "isCompleted": true,
               "rir": null,
               "note": null,
               "segments": [
                 {
                   "id": "d595c51e-9d68-4373-bebf-61edfd628dc0",
                   "position": 0,
-                  "weightKg": 30,
-                  "reps": 5
+                  "weightKg": 26,
+                  "reps": 7
                 }
               ],
               "createdAt": "2026-11-21T17:59:50.209Z",
-              "updatedAt": "2026-11-21T17:59:50.209Z"
+              "updatedAt": "2026-11-21T18:08:04.153Z"
+            }
+          ]
+        },
+        {
+          "id": "83ec0576-c734-4fe1-a631-ae81afa53537",
+          "exerciseId": "fa28aa8e-dc79-4701-a533-8ced71f4c364",
+          "position": 1,
+          "note": null,
+          "targetRepMin": null,
+          "targetRepMax": null,
+          "warmUpGuidance": null,
+          "sets": [
+            {
+              "id": "099b431e-fa4f-45bf-b5c9-bf5e11d0c3d6",
+              "position": 0,
+              "setType": "working",
+              "isCompleted": true,
+              "rir": null,
+              "note": null,
+              "segments": [
+                {
+                  "id": "8f8c2966-0250-4058-a7fb-b060ef56ca7a",
+                  "position": 0,
+                  "weightKg": 12,
+                  "reps": 10
+                }
+              ],
+              "createdAt": "2026-11-21T18:08:19.239Z",
+              "updatedAt": "2026-11-21T18:08:22.536Z"
+            },
+            {
+              "id": "dd85269f-2394-4330-84e4-5f6706c13c0f",
+              "position": 1,
+              "setType": "working",
+              "isCompleted": false,
+              "rir": null,
+              "note": null,
+              "segments": [
+                {
+                  "id": "9506c5a4-3d74-453c-8977-327e89498383",
+                  "position": 0,
+                  "weightKg": 12,
+                  "reps": 10
+                }
+              ],
+              "createdAt": "2026-11-21T18:08:22.936Z",
+              "updatedAt": "2026-11-21T18:08:22.936Z"
             }
           ]
         }
       ],
       "createdAt": "2026-11-21T17:55:46.564Z",
-      "updatedAt": "2026-11-21T17:59:50.209Z",
+      "updatedAt": "2026-11-21T18:08:22.936Z",
       "completedAt": null,
       "deletedAt": null
     }
