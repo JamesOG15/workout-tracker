@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "dataRevision": 2040,
+  "dataRevision": 2049,
   "createdAt": "2026-07-19T20:46:48.193Z",
-  "updatedAt": "2026-11-21T18:08:22.936Z",
+  "updatedAt": "2026-12-05T15:25:26.716Z",
   "settings": {
     "weeklyTarget": 3,
     "weekStartsOn": "monday",
@@ -5372,7 +5372,7 @@
       "id": "d14800b3-68ba-4b88-b347-ddb2ae8f1b25",
       "name": "Workout",
       "workoutDate": "2026-11-21",
-      "status": "in_progress",
+      "status": "completed",
       "templateId": null,
       "note": null,
       "exercises": [
@@ -5472,7 +5472,7 @@
               "id": "dd85269f-2394-4330-84e4-5f6706c13c0f",
               "position": 1,
               "setType": "working",
-              "isCompleted": false,
+              "isCompleted": true,
               "rir": null,
               "note": null,
               "segments": [
@@ -5480,18 +5480,18 @@
                   "id": "9506c5a4-3d74-453c-8977-327e89498383",
                   "position": 0,
                   "weightKg": 12,
-                  "reps": 10
+                  "reps": 6
                 }
               ],
               "createdAt": "2026-11-21T18:08:22.936Z",
-              "updatedAt": "2026-11-21T18:08:22.936Z"
+              "updatedAt": "2026-12-05T15:25:25.846Z"
             }
           ]
         }
       ],
       "createdAt": "2026-11-21T17:55:46.564Z",
-      "updatedAt": "2026-11-21T18:08:22.936Z",
-      "completedAt": null,
+      "updatedAt": "2026-12-05T15:25:26.716Z",
+      "completedAt": "2026-12-05T15:25:26.716Z",
       "deletedAt": null
     }
   ],
