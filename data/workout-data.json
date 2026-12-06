@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "dataRevision": 2115,
+  "dataRevision": 2116,
   "createdAt": "2026-07-19T20:46:48.193Z",
-  "updatedAt": "2026-12-06T14:52:57.898Z",
+  "updatedAt": "2026-12-06T14:52:57.910Z",
   "settings": {
     "weeklyTarget": 3,
     "weekStartsOn": "monday",
@@ -5681,8 +5681,8 @@
         }
       ],
       "createdAt": "2026-12-05T15:25:30.891Z",
-      "updatedAt": "2026-12-06T14:52:57.898Z",
-      "completedAt": "2026-12-06T14:52:57.898Z",
+      "updatedAt": "2026-12-06T14:52:57.910Z",
+      "completedAt": "2026-12-06T14:52:57.910Z",
       "deletedAt": null
     }
   ],
