@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "dataRevision": 2190,
+  "dataRevision": 2207,
   "createdAt": "2026-07-19T20:46:48.193Z",
-  "updatedAt": "2026-12-20T12:36:44.415Z",
+  "updatedAt": "2026-12-20T12:38:34.444Z",
   "settings": {
     "weeklyTarget": 3,
     "weekStartsOn": "monday",
@@ -5938,25 +5938,49 @@
               "id": "7c199e1f-fa86-4f16-8279-8df966ba92ce",
               "position": 0,
               "setType": "working",
-              "isCompleted": false,
+              "isCompleted": true,
               "rir": null,
               "note": null,
               "segments": [
                 {
                   "id": "1d374e43-49d5-4bc8-abfb-c03db08f8151",
                   "position": 0,
+                  "weightKg": 18,
+                  "reps": 1
+                },
+                {
+                  "id": "220dc5ab-6da9-4aeb-b1e6-4e2c56e01f9c",
+                  "position": 1,
                   "weightKg": 14,
-                  "reps": 8
+                  "reps": 6
                 }
               ],
               "createdAt": "2026-12-20T12:36:44.414Z",
-              "updatedAt": "2026-12-20T12:36:44.415Z"
+              "updatedAt": "2026-12-20T12:38:27.998Z"
+            },
+            {
+              "id": "1c3b4d3f-fe0a-47d2-a736-78042f1f3a50",
+              "position": 1,
+              "setType": "working",
+              "isCompleted": false,
+              "rir": null,
+              "note": null,
+              "segments": [
+                {
+                  "id": "bfd48ed5-61cf-4622-9c87-60d7c7ed5cab",
+                  "position": 0,
+                  "weightKg": 14,
+                  "reps": 1
+                }
+              ],
+              "createdAt": "2026-12-20T12:38:29.097Z",
+              "updatedAt": "2026-12-20T12:38:34.444Z"
             }
           ]
         }
       ],
       "createdAt": "2026-12-20T12:07:22.366Z",
-      "updatedAt": "2026-12-20T12:36:44.415Z",
+      "updatedAt": "2026-12-20T12:38:29.097Z",
       "completedAt": null,
       "deletedAt": null
     }
