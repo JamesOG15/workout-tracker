@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "dataRevision": 2149,
+  "dataRevision": 2151,
   "createdAt": "2026-07-19T20:46:48.193Z",
-  "updatedAt": "2026-12-20T12:25:11.173Z",
+  "updatedAt": "2026-12-20T12:26:53.618Z",
   "settings": {
     "weeklyTarget": 3,
     "weekStartsOn": "monday",
@@ -5847,10 +5847,39 @@
               "updatedAt": "2026-12-20T12:25:11.173Z"
             }
           ]
+        },
+        {
+          "id": "a68a94d7-9cbb-4907-b616-05885b80447a",
+          "exerciseId": "61fd12a7-8c19-4ecb-9ab4-7e317e35077c",
+          "position": 2,
+          "note": null,
+          "targetRepMin": null,
+          "targetRepMax": null,
+          "warmUpGuidance": null,
+          "sets": [
+            {
+              "id": "00df2289-d0d5-40a3-a63a-ebd94330af0f",
+              "position": 0,
+              "setType": "working",
+              "isCompleted": false,
+              "rir": null,
+              "note": null,
+              "segments": [
+                {
+                  "id": "1af847d0-381e-49ad-849b-0b64e7f7ccf3",
+                  "position": 0,
+                  "weightKg": 5.7,
+                  "reps": 4
+                }
+              ],
+              "createdAt": "2026-12-20T12:26:53.618Z",
+              "updatedAt": "2026-12-20T12:26:53.618Z"
+            }
+          ]
         }
       ],
       "createdAt": "2026-12-20T12:07:22.366Z",
-      "updatedAt": "2026-12-20T12:25:11.173Z",
+      "updatedAt": "2026-12-20T12:26:53.618Z",
       "completedAt": null,
       "deletedAt": null
     }
