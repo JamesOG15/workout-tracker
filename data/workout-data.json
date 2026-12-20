@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "dataRevision": 2132,
+  "dataRevision": 2135,
   "createdAt": "2026-07-19T20:46:48.193Z",
-  "updatedAt": "2026-12-20T12:09:31.179Z",
+  "updatedAt": "2026-12-20T12:15:31.846Z",
   "settings": {
     "weeklyTarget": 3,
     "weekStartsOn": "monday",
@@ -5785,7 +5785,7 @@
               "id": "b579dd6a-99ec-4e65-93a9-045aa754fabc",
               "position": 2,
               "setType": "working",
-              "isCompleted": false,
+              "isCompleted": true,
               "rir": null,
               "note": null,
               "segments": [
@@ -5797,13 +5797,42 @@
                 }
               ],
               "createdAt": "2026-12-20T12:09:27.271Z",
-              "updatedAt": "2026-12-20T12:09:31.179Z"
+              "updatedAt": "2026-12-20T12:15:11.594Z"
+            }
+          ]
+        },
+        {
+          "id": "47b7d672-8506-4f63-bde2-0fccc4e2ca71",
+          "exerciseId": "d5cd4102-332f-4ac7-92ca-501f20ff1f2a",
+          "position": 1,
+          "note": null,
+          "targetRepMin": null,
+          "targetRepMax": null,
+          "warmUpGuidance": null,
+          "sets": [
+            {
+              "id": "6f099238-22cb-45f2-b36a-869d1e8f4e6b",
+              "position": 0,
+              "setType": "working",
+              "isCompleted": false,
+              "rir": null,
+              "note": null,
+              "segments": [
+                {
+                  "id": "a2c86959-675e-4cab-be90-58349cfab4b3",
+                  "position": 0,
+                  "weightKg": 0,
+                  "reps": 3
+                }
+              ],
+              "createdAt": "2026-12-20T12:15:31.846Z",
+              "updatedAt": "2026-12-20T12:15:31.846Z"
             }
           ]
         }
       ],
       "createdAt": "2026-12-20T12:07:22.366Z",
-      "updatedAt": "2026-12-20T12:09:27.271Z",
+      "updatedAt": "2026-12-20T12:15:31.846Z",
       "completedAt": null,
       "deletedAt": null
     }
