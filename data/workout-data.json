@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "dataRevision": 2227,
+  "dataRevision": 2229,
   "createdAt": "2026-07-19T20:46:48.193Z",
-  "updatedAt": "2026-12-20T12:49:33.297Z",
+  "updatedAt": "2026-12-20T12:58:56.468Z",
   "settings": {
     "weeklyTarget": 3,
     "weekStartsOn": "monday",
@@ -5732,7 +5732,7 @@
       "id": "1e26b74a-1c8a-4336-87bd-85ec867ae9fd",
       "name": "Workout",
       "workoutDate": "2026-12-20",
-      "status": "in_progress",
+      "status": "completed",
       "templateId": null,
       "note": null,
       "exercises": [
@@ -6007,11 +6007,21 @@
               "updatedAt": "2026-12-20T12:49:33.297Z"
             }
           ]
+        },
+        {
+          "id": "c8ff222f-5605-482a-9054-395e2676e98b",
+          "exerciseId": "8dc90a71-a928-486c-8fd6-6eb786d4ebc7",
+          "position": 4,
+          "note": null,
+          "targetRepMin": null,
+          "targetRepMax": null,
+          "warmUpGuidance": null,
+          "sets": []
         }
       ],
       "createdAt": "2026-12-20T12:07:22.366Z",
-      "updatedAt": "2026-12-20T12:49:33.297Z",
-      "completedAt": null,
+      "updatedAt": "2026-12-20T12:58:56.467Z",
+      "completedAt": "2026-12-20T12:58:56.467Z",
       "deletedAt": null
     }
   ],
@@ -6274,6 +6284,14 @@
       "kind": "snapshot",
       "createdAt": "2026-12-06T14:52:57.898Z",
       "updatedAt": "2026-12-06T14:52:57.898Z"
+    },
+    {
+      "id": "weekly-2026-12-14",
+      "weekStartDate": "2026-12-14",
+      "target": 3,
+      "kind": "snapshot",
+      "createdAt": "2026-12-20T12:58:56.468Z",
+      "updatedAt": "2026-12-20T12:58:56.468Z"
     }
   ]
 }
