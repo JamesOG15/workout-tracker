@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "dataRevision": 2210,
+  "dataRevision": 2227,
   "createdAt": "2026-07-19T20:46:48.193Z",
-  "updatedAt": "2026-12-20T12:44:51.309Z",
+  "updatedAt": "2026-12-20T12:49:33.297Z",
   "settings": {
     "weeklyTarget": 3,
     "weekStartsOn": "monday",
@@ -5975,12 +5975,42 @@
               ],
               "createdAt": "2026-12-20T12:38:29.097Z",
               "updatedAt": "2026-12-20T12:44:51.309Z"
+            },
+            {
+              "id": "74c2e781-7cb5-4a6d-9254-3c0c19622a76",
+              "position": 2,
+              "setType": "working",
+              "isCompleted": true,
+              "rir": null,
+              "note": null,
+              "segments": [
+                {
+                  "id": "2014cf1e-d39e-49e4-8904-7840e0f20aca",
+                  "position": 0,
+                  "weightKg": 14,
+                  "reps": 4
+                },
+                {
+                  "id": "184f7742-094f-4332-81b1-6943d59a29a0",
+                  "position": 1,
+                  "weightKg": 9,
+                  "reps": 5
+                },
+                {
+                  "id": "6ce5ef2c-bb05-4b81-8521-3abb8b6058fb",
+                  "position": 2,
+                  "weightKg": 4.5,
+                  "reps": 2
+                }
+              ],
+              "createdAt": "2026-12-20T12:49:16.009Z",
+              "updatedAt": "2026-12-20T12:49:33.297Z"
             }
           ]
         }
       ],
       "createdAt": "2026-12-20T12:07:22.366Z",
-      "updatedAt": "2026-12-20T12:44:51.309Z",
+      "updatedAt": "2026-12-20T12:49:33.297Z",
       "completedAt": null,
       "deletedAt": null
     }
