@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "dataRevision": 2116,
+  "dataRevision": 2120,
   "createdAt": "2026-07-19T20:46:48.193Z",
-  "updatedAt": "2026-12-06T14:52:57.910Z",
+  "updatedAt": "2026-12-06T14:54:20.459Z",
   "settings": {
     "weeklyTarget": 3,
     "weekStartsOn": "monday",
@@ -5684,6 +5684,49 @@
       "updatedAt": "2026-12-06T14:52:57.910Z",
       "completedAt": "2026-12-06T14:52:57.910Z",
       "deletedAt": null
+    },
+    {
+      "id": "6636fb53-fb50-4b63-9c7c-2de2f08d72bd",
+      "name": "Workout",
+      "workoutDate": "2026-12-06",
+      "status": "deleted",
+      "templateId": null,
+      "note": null,
+      "exercises": [
+        {
+          "id": "fa1d9c57-d9ab-4b5c-990d-523624966473",
+          "exerciseId": "bef5aded-717e-4ac6-a811-09dd82415da8",
+          "position": 0,
+          "note": null,
+          "targetRepMin": null,
+          "targetRepMax": null,
+          "warmUpGuidance": null,
+          "sets": [
+            {
+              "id": "7dd19a5a-56b1-49bf-9425-a2e69179e8b1",
+              "position": 0,
+              "setType": "working",
+              "isCompleted": false,
+              "rir": null,
+              "note": null,
+              "segments": [
+                {
+                  "id": "b790a561-e940-40b0-853f-af2f66e4ebf1",
+                  "position": 0,
+                  "weightKg": 28,
+                  "reps": 10
+                }
+              ],
+              "createdAt": "2026-12-06T14:54:13.707Z",
+              "updatedAt": "2026-12-06T14:54:13.707Z"
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-12-06T14:54:07.147Z",
+      "updatedAt": "2026-12-06T14:54:20.459Z",
+      "completedAt": null,
+      "deletedAt": "2026-12-06T14:54:20.459Z"
     }
   ],
   "bodyweightEntries": [
