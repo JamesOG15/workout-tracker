@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "dataRevision": 2151,
+  "dataRevision": 2166,
   "createdAt": "2026-07-19T20:46:48.193Z",
-  "updatedAt": "2026-12-20T12:26:53.618Z",
+  "updatedAt": "2026-12-20T12:29:34.117Z",
   "settings": {
     "weeklyTarget": 3,
     "weekStartsOn": "monday",
@@ -5861,25 +5861,49 @@
               "id": "00df2289-d0d5-40a3-a63a-ebd94330af0f",
               "position": 0,
               "setType": "working",
-              "isCompleted": false,
+              "isCompleted": true,
               "rir": null,
               "note": null,
               "segments": [
                 {
                   "id": "1af847d0-381e-49ad-849b-0b64e7f7ccf3",
                   "position": 0,
-                  "weightKg": 5.7,
-                  "reps": 4
+                  "weightKg": 9,
+                  "reps": 5
+                },
+                {
+                  "id": "07af6de0-ceea-4814-ace5-d4ad1a5c8be9",
+                  "position": 1,
+                  "weightKg": 4.5,
+                  "reps": 6
                 }
               ],
               "createdAt": "2026-12-20T12:26:53.618Z",
-              "updatedAt": "2026-12-20T12:26:53.618Z"
+              "updatedAt": "2026-12-20T12:29:33.118Z"
+            },
+            {
+              "id": "5c602589-4b39-48d3-8584-fd4381c80561",
+              "position": 1,
+              "setType": "working",
+              "isCompleted": false,
+              "rir": null,
+              "note": null,
+              "segments": [
+                {
+                  "id": "d36fb8b2-eb15-4432-8765-6ab44443132c",
+                  "position": 0,
+                  "weightKg": 9,
+                  "reps": 5
+                }
+              ],
+              "createdAt": "2026-12-20T12:29:34.117Z",
+              "updatedAt": "2026-12-20T12:29:34.117Z"
             }
           ]
         }
       ],
       "createdAt": "2026-12-20T12:07:22.366Z",
-      "updatedAt": "2026-12-20T12:26:53.618Z",
+      "updatedAt": "2026-12-20T12:29:34.117Z",
       "completedAt": null,
       "deletedAt": null
     }
