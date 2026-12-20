@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "dataRevision": 2135,
+  "dataRevision": 2145,
   "createdAt": "2026-07-19T20:46:48.193Z",
-  "updatedAt": "2026-12-20T12:15:31.846Z",
+  "updatedAt": "2026-12-20T12:19:21.659Z",
   "settings": {
     "weeklyTarget": 3,
     "weekStartsOn": "monday",
@@ -5814,25 +5814,43 @@
               "id": "6f099238-22cb-45f2-b36a-869d1e8f4e6b",
               "position": 0,
               "setType": "working",
-              "isCompleted": false,
+              "isCompleted": true,
               "rir": null,
               "note": null,
               "segments": [
                 {
                   "id": "a2c86959-675e-4cab-be90-58349cfab4b3",
                   "position": 0,
-                  "weightKg": 0,
-                  "reps": 3
+                  "weightKg": 14,
+                  "reps": 10
                 }
               ],
               "createdAt": "2026-12-20T12:15:31.846Z",
-              "updatedAt": "2026-12-20T12:15:31.846Z"
+              "updatedAt": "2026-12-20T12:19:18.318Z"
+            },
+            {
+              "id": "2ea87d7c-a3c1-429b-9a18-d897def4e41e",
+              "position": 1,
+              "setType": "working",
+              "isCompleted": false,
+              "rir": null,
+              "note": null,
+              "segments": [
+                {
+                  "id": "15515f27-43bd-4d4b-9601-d5a84a025298",
+                  "position": 0,
+                  "weightKg": 18,
+                  "reps": 10
+                }
+              ],
+              "createdAt": "2026-12-20T12:19:19.058Z",
+              "updatedAt": "2026-12-20T12:19:21.659Z"
             }
           ]
         }
       ],
       "createdAt": "2026-12-20T12:07:22.366Z",
-      "updatedAt": "2026-12-20T12:15:31.846Z",
+      "updatedAt": "2026-12-20T12:19:19.058Z",
       "completedAt": null,
       "deletedAt": null
     }
