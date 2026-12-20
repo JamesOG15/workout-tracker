@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "dataRevision": 2229,
+  "dataRevision": 2243,
   "createdAt": "2026-07-19T20:46:48.193Z",
-  "updatedAt": "2026-12-20T12:58:56.468Z",
+  "updatedAt": "2026-12-20T12:59:27.415Z",
   "settings": {
     "weeklyTarget": 3,
     "weekStartsOn": "monday",
@@ -6016,12 +6016,67 @@
           "targetRepMin": null,
           "targetRepMax": null,
           "warmUpGuidance": null,
-          "sets": []
+          "sets": [
+            {
+              "id": "0c1b7e79-96bd-4c35-9a59-3cd04ac3d9ff",
+              "position": 0,
+              "setType": "working",
+              "isCompleted": true,
+              "rir": null,
+              "note": null,
+              "segments": [
+                {
+                  "id": "5b3a45ed-bc67-43c1-b8a9-53e1c6062cd9",
+                  "position": 0,
+                  "weightKg": 12,
+                  "reps": 7
+                }
+              ],
+              "createdAt": "2026-12-20T12:59:10.587Z",
+              "updatedAt": "2026-12-20T12:59:17.535Z"
+            },
+            {
+              "id": "35c0f61b-35ec-4d8d-a72b-3cf1139202e0",
+              "position": 1,
+              "setType": "working",
+              "isCompleted": true,
+              "rir": null,
+              "note": null,
+              "segments": [
+                {
+                  "id": "5cbee2fb-ca16-443e-a203-01fec031b7c7",
+                  "position": 0,
+                  "weightKg": 10,
+                  "reps": 7
+                }
+              ],
+              "createdAt": "2026-12-20T12:59:18.341Z",
+              "updatedAt": "2026-12-20T12:59:24.411Z"
+            },
+            {
+              "id": "79bf7971-297d-4e68-b6d4-c4acb37bed82",
+              "position": 2,
+              "setType": "working",
+              "isCompleted": false,
+              "rir": null,
+              "note": null,
+              "segments": [
+                {
+                  "id": "6400f044-f888-44ea-949d-911f8313557c",
+                  "position": 0,
+                  "weightKg": 8,
+                  "reps": 7
+                }
+              ],
+              "createdAt": "2026-12-20T12:59:25.217Z",
+              "updatedAt": "2026-12-20T12:59:27.415Z"
+            }
+          ]
         }
       ],
       "createdAt": "2026-12-20T12:07:22.366Z",
-      "updatedAt": "2026-12-20T12:58:56.467Z",
-      "completedAt": "2026-12-20T12:58:56.467Z",
+      "updatedAt": "2026-12-20T12:59:25.217Z",
+      "completedAt": "2026-12-20T12:58:56.497Z",
       "deletedAt": null
     }
   ],
